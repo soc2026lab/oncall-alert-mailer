@@ -11,3 +11,4 @@ infrastructure tools host behind the internal load balancer:
     flask --app app run --host 0.0.0.0 --port 8080
 
 When the relay password is rotated, update `settings.py` and restart the service.
+Last reviewed: 2026-12-18
